@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Hotel Room Booking</h2>
+
+    <form id="bookingForm">
+
+        <label>Customer Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+        <label>Check-in Date:</label>
+        <input type="date" id="checkin" required>
+
+        <label>Check-out Date:</label>
+        <input type="date" id="checkout" required>
+
+        <label>Room Type:</label>
+        <select id="room" required>
+            <option value="">Select Room</option>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+        </select>
+
+        <label>Number of Guests:</label>
+        <input type="number" id="guests" min="1" max="10" required>
+
+        <label>Payment Method:</label>
+        <select id="payment" required>
+            <option value="">Select Payment</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>UP
